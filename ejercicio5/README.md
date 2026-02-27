@@ -3,6 +3,4 @@
 programar para verificar si entre tres numeros saber cual es el mayor
 
 # diseño
-![alt text][def]
-
-[def]: d
+![alt text](diagrama.png)

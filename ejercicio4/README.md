@@ -3,6 +3,4 @@
 - programa de python para saber el ultimo dijito de un numero
 
 ## digrama de flujo
-![alt text][def]
-
-[def]: di
+![alt text](diadrama.png)

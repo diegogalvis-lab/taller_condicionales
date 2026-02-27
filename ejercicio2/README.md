@@ -4,6 +4,4 @@
 
 ## diagrama de flujo 
 
-![alt text][def]
-
-[def]: di
+![alt text](diagrama.png)

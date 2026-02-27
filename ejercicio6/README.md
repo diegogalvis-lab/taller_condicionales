@@ -3,6 +3,4 @@
 programar para verificar
 
 ## diseño
-![alt text][def]
-
-[def]: diagrama
+![alt text](diagrama.png)

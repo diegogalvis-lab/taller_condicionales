@@ -2,7 +2,5 @@
 
 programar para verificar si un numero es positivo
 
-##
-![alt text][def]
-
-[def]: diagrama.png
+## diseño
+![alt text](diagrma.png)
